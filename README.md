@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there 👋
+I'm Rea , a computer science student based in South Africa 
 
-<!--
-**rea-morapedi/rea-morapedi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+When I'm not coding I'm on the water rowing, lost in a 
+book, or building with robotics.
 
-Here are some ideas to get you started:
+Currently lowkey obsessed with how numbers can literally predict and solve real world problems
+— turns out math is more useful than people think.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My stack: Java | C# | MATLAB | R | HTML
+
+Always down to collaborate on something meaningful.
+You can reach me at: reamorapedi01@gmail.com
+
+**Fun Facts:**
+- Pineapple belongs on pizza 
+- Funny and chill until the deadline hits
+- Conformity gate is real #strangerthings
